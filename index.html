@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbie Magic Academy — Escola de Magia</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="./src/scenery.js"></script>
+  <script defer src="./src/game-scene.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Barbie Magic Academy</span>
+      </div>
+      <span class="header-note">Um novo mundo espera por você</span>
+    </header>
+
+    <section class="hero screen" id="landing-screen" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✧</span> Sua jornada começa aqui</p>
+        <h1 id="hero-title">Escola <span>de Magia</span></h1>
+        <p class="welcome">
+          Entre em um universo de encantos, descubra seus dons e prepare-se
+          para viver aventuras extraordinárias.
+        </p>
+        <div class="hero-actions">
+          <button class="enter-button" id="enter-button" type="button">
+            Entrar na Academia
+            <span aria-hidden="true">→</span>
+          </button>
+          <button class="back-button game-launch-button" id="game-button" type="button">
+            Explorar o Pátio da Academia
+            <span aria-hidden="true">✦</span>
+          </button>
+        </div>
+        <p class="small-note"><span aria-hidden="true">✦</span> A magia está mais perto do que você imagina</p>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="Ilustração da Academia de Magia em um jardim encantado">
+        <span class="star star-one" aria-hidden="true">✦</span>
+        <span class="star star-two" aria-hidden="true">✧</span>
+        <span class="star star-three" aria-hidden="true">✦</span>
+        <span class="moon" aria-hidden="true"></span>
+        <div class="image-slot castle-slot">
+          <svg class="academy-illustration" viewBox="0 0 320 260" aria-hidden="true">
+            <defs>
+              <linearGradient id="academy-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ddd0f3"/>
+                <stop offset="0.62" stop-color="#ffe4ef"/>
+                <stop offset="1" stop-color="#fff5df"/>
+              </linearGradient>
+              <linearGradient id="academy-castle" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff8fc"/>
+                <stop offset="1" stop-color="#eca4cc"/>
+              </linearGradient>
+              <linearGradient id="academy-roof" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#bd92d2"/>
+                <stop offset="1" stop-color="#815d9e"/>
+              </linearGradient>
+              <filter id="academy-glow" x="-80%" y="-80%" width="260%" height="260%">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <rect x="3" y="3" width="314" height="254" rx="20" fill="url(#academy-sky)"/>
+            <circle cx="258" cy="48" r="20" fill="#fff9e9" opacity=".92"/>
+            <circle cx="265" cy="42" r="20" fill="#ddd0f3"/>
+            <path d="M4 175 Q58 145 116 176 T232 171 T316 174 V256 H4Z" fill="#c6b5d5" opacity=".62"/>
+            <path d="M4 202 Q75 177 144 205 T316 195 V256 H4Z" fill="#a5b99c" opacity=".72"/>
+            <path d="M82 220 L97 169 H223 L240 220Z" fill="#f3d9e8" stroke="#d3adca" stroke-width="2"/>
+            <rect x="103" y="112" width="114" height="91" rx="4" fill="url(#academy-castle)" stroke="#d7a2c6" stroke-width="2"/>
+            <rect x="132" y="88" width="56" height="115" rx="4" fill="#fff0f8" stroke="#d7a2c6" stroke-width="2"/>
+            <rect x="65" y="134" width="43" height="70" rx="4" fill="#f2c5dd" stroke="#d7a2c6" stroke-width="2"/>
+            <rect x="212" y="134" width="43" height="70" rx="4" fill="#f2c5dd" stroke="#d7a2c6" stroke-width="2"/>
+            <path d="M57 137 L86 82 L116 137Z" fill="url(#academy-roof)" stroke="#fff1d2" stroke-width="2"/>
+            <path d="M124 92 L160 25 L196 92Z" fill="url(#academy-roof)" stroke="#fff1d2" stroke-width="2"/>
+            <path d="M202 137 L233 82 L264 137Z" fill="url(#academy-roof)" stroke="#fff1d2" stroke-width="2"/>
+            <path d="M145 203 V171 A15 15 0 0 1 175 171 V203Z" fill="#79558b"/>
+            <path d="M77 164 V148 A8 8 0 0 1 93 148 V164Z M226 164 V148 A8 8 0 0 1 242 148 V164Z" fill="#fff4c9" filter="url(#academy-glow)"/>
+            <path d="M144 124 V110 A8 8 0 0 1 160 110 V124Z M176 124 V110 A8 8 0 0 1 192 110 V124Z" fill="#fff4c9"/>
+            <path d="M160 12 L164 21 L160 30 L156 21Z" fill="#fff3c8" filter="url(#academy-glow)"/>
+            <circle cx="44" cy="62" r="2.5" fill="#fff" filter="url(#academy-glow)"/>
+            <path d="M286 99 L289 106 L296 109 L289 112 L286 119 L283 112 L276 109 L283 106Z" fill="#fff5d5"/>
+            <path d="M37 134 L40 141 L47 144 L40 147 L37 154 L34 147 L27 144 L34 141Z" fill="#fff5d5"/>
+            <path d="M44 226 Q74 210 103 226 M220 230 Q252 209 282 226" fill="none" stroke="#77956d" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span class="slot-label">Academia das Estrelas</span>
+        </div>
+        <div class="image-slot magic-slot">
+          <span class="slot-symbol" aria-hidden="true">✧</span>
+          <span class="slot-label">Estrelas e magia</span>
+        </div>
+        <span class="orbit orbit-one" aria-hidden="true"></span>
+        <span class="orbit orbit-two" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="game-screen screen" id="game-screen" aria-labelledby="game-title" hidden>
+      <div class="lab-heading">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✧</span> Primeiro cenário explorável</p>
+          <h1 id="game-title" tabindex="-1">Pátio da <span>Academia</span></h1>
+          <p>Percorra o pátio, conheça a comunidade da Academia e descubra seus lugares mágicos.</p>
+        </div>
+        <button class="back-button" id="back-to-home" type="button">
+          <span aria-hidden="true">←</span> Voltar ao início
+        </button>
+      </div>
+      <div class="game-viewport" id="game-viewport" role="region" aria-label="Cena interativa do pátio da Academia">
+        <div class="player-hud" id="player-hud" aria-label="Informações do jogador">
+          <span class="player-hud-crest" id="player-hud-emblem" aria-hidden="true">✦</span>
+          <span class="player-hud-copy">
+            <span class="player-hud-name" id="player-hud-name">Aprendiz</span>
+            <span class="player-hud-house" id="player-hud-house">Casa Estrela</span>
+          </span>
+          <span class="player-hud-sparkle" aria-hidden="true">✧</span>
+        </div>
+        <p class="game-error" id="game-error" role="alert" hidden></p>
+        <p class="interaction-prompt" id="interaction-prompt" role="status" aria-live="polite">
+          Use W, A, S, D ou as setas para caminhar.
+        </p>
+        <section class="game-dialog" id="game-dialog" role="dialog" aria-labelledby="dialog-name" aria-describedby="dialog-text" hidden>
+          <p class="dialog-role" id="dialog-role"></p>
+          <h2 id="dialog-name"></h2>
+          <p class="dialog-text" id="dialog-text"></p>
+          <button class="dialog-next" id="dialog-next" type="button">Continuar (E)</button>
+        </section>
+        <div class="touch-controls" role="group" aria-label="Controles de toque">
+          <div class="touch-dpad">
+            <button class="touch-move touch-up" type="button" data-key="arrowup" aria-label="Caminhar para cima">▲</button>
+            <button class="touch-move touch-left" type="button" data-key="arrowleft" aria-label="Caminhar para a esquerda">◀</button>
+            <button class="touch-move touch-down" type="button" data-key="arrowdown" aria-label="Caminhar para baixo">▼</button>
+            <button class="touch-move touch-right" type="button" data-key="arrowright" aria-label="Caminhar para a direita">▶</button>
+          </div>
+          <button class="touch-interact" id="interact-button" type="button" aria-label="Interagir">
+            Interagir · E
+          </button>
+        </div>
+      </div>
+      <p class="game-hint">W, A, S, D ou setas para caminhar · clique em alguém ou em um lugar · E para interagir.</p>
+    </section>
+
+    <section class="onboarding screen" id="welcome-screen" aria-labelledby="welcome-title" hidden>
+      <div class="onboarding-card">
+        <p class="eyebrow"><span aria-hidden="true">✧</span> Sua aventura começa agora</p>
+        <h1 id="welcome-title">Boas-vindas à Academia</h1>
+        <p class="welcome">Como devemos chamar você, jovem aprendiz?</p>
+
+        <form id="name-form" novalidate>
+          <label for="player-name">Seu nome ou apelido</label>
+          <input
+            id="player-name"
+            name="player-name"
+            type="text"
+            maxlength="30"
+            autocomplete="nickname"
+            placeholder="Digite seu nome"
+            aria-describedby="form-error"
+            required
+          >
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button class="enter-button" type="submit">
+            Continuar
+            <span aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <p class="personal-message" id="personal-message" aria-live="polite" hidden></p>
+
+        <section class="house-selection" id="house-selection" aria-labelledby="house-title" hidden>
+          <div class="house-intro">
+            <h2 id="house-title" tabindex="-1">Escolha sua casa mágica</h2>
+            <p>Descubra qual casa combina com a sua essência.</p>
+          </div>
+
+          <fieldset class="house-grid" id="house-options">
+            <legend class="visually-hidden">Escolha uma das quatro casas</legend>
+            <label class="house-card" for="house-phoenix">
+              <input class="house-radio" id="house-phoenix" name="house" type="radio" value="Fênix">
+              <span class="house-symbol" aria-hidden="true">🔥</span>
+              <span class="house-name">Fênix</span>
+              <span class="house-description">Coragem para enfrentar desafios e recomeçar com esperança.</span>
+            </label>
+
+            <label class="house-card" for="house-dragon">
+              <input class="house-radio" id="house-dragon" name="house" type="radio" value="Dragão">
+              <span class="house-symbol" aria-hidden="true">🐉</span>
+              <span class="house-name">Dragão</span>
+              <span class="house-description">Força e determinação para proteger aquilo em que acredita.</span>
+            </label>
+
+            <label class="house-card" for="house-star">
+              <input class="house-radio" id="house-star" name="house" type="radio" value="Estrela">
+              <span class="house-symbol" aria-hidden="true">✨</span>
+              <span class="house-name">Estrela</span>
+              <span class="house-description">Inteligência e curiosidade para encontrar novas respostas.</span>
+            </label>
+
+            <label class="house-card" for="house-moon">
+              <input class="house-radio" id="house-moon" name="house" type="radio" value="Lua">
+              <span class="house-symbol" aria-hidden="true">🌙</span>
+              <span class="house-name">Lua</span>
+              <span class="house-description">Criatividade para imaginar possibilidades e criar encantos.</span>
+            </label>
+          </fieldset>
+
+          <p class="house-message" id="house-message" role="status" aria-live="polite" hidden></p>
+          <button class="enter-button house-continue" id="go-to-lab" type="button" hidden>
+            Ir ao Laboratório
+            <span aria-hidden="true">→</span>
+          </button>
+        </section>
+      </div>
+      <span class="onboarding-star onboarding-star-one" aria-hidden="true">✦</span>
+      <span class="onboarding-star onboarding-star-two" aria-hidden="true">✧</span>
+    </section>
+
+    <section class="lab-screen screen" id="lab-screen" aria-labelledby="lab-title" hidden>
+      <div class="lab-heading">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✧</span> Pratique sua magia</p>
+          <h1 id="lab-title" tabindex="-1">Laboratório <span>de Feitiços</span></h1>
+          <p>Escolha um feitiço e veja a magia acontecer.</p>
+        </div>
+        <div class="lab-actions">
+          <button class="back-button" id="back-to-houses" type="button">
+            <span aria-hidden="true">←</span> Voltar às Casas
+          </button>
+          <button class="back-button" id="back-to-home-from-lab" type="button">
+            <span aria-hidden="true">⌂</span> Menu Principal
+          </button>
+          <button class="enter-button lab-explore-button" id="explore-academy-button" type="button">
+            Explorar o Pátio
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="spell-grid">
+        <article class="spell-card">
+          <div class="spell-art" aria-hidden="true">
+            <span class="spell-symbol lumos-symbol">✦</span>
+            <span class="spell-effect spell-effect-lumos"></span>
+          </div>
+          <div class="spell-info">
+            <h2>Lumos</h2>
+            <p>Cria um brilho mágico para iluminar o caminho.</p>
+            <button class="spell-cast" type="button" data-spell="Lumos">Lançar feitiço</button>
+          </div>
+        </article>
+
+        <article class="spell-card">
+          <div class="spell-art" aria-hidden="true">
+            <span class="spell-symbol">💧</span>
+            <span class="spell-effect spell-effect-water"></span>
+          </div>
+          <div class="spell-info">
+            <h2>Aquamenti</h2>
+            <p>Faz aparecer gotas de água encantadas.</p>
+            <button class="spell-cast" type="button" data-spell="Aquamenti">Lançar feitiço</button>
+          </div>
+        </article>
+
+        <article class="spell-card">
+          <div class="spell-art" aria-hidden="true">
+            <span class="spell-symbol">🔥</span>
+            <span class="spell-effect spell-effect-fire"></span>
+          </div>
+          <div class="spell-info">
+            <h2>Incendio</h2>
+            <p>Invoca pequenas chamas apenas ilustrativas.</p>
+            <button class="spell-cast" type="button" data-spell="Incendio">Lançar feitiço</button>
+          </div>
+        </article>
+
+        <article class="spell-card">
+          <div class="spell-art" aria-hidden="true">
+            <span class="spell-symbol">✨</span>
+            <span class="spell-effect spell-effect-particles"></span>
+          </div>
+          <div class="spell-info">
+            <h2>Expecto</h2>
+            <p>Solta uma explosão de partículas mágicas.</p>
+            <button class="spell-cast" type="button" data-spell="Expecto">Lançar feitiço</button>
+          </div>
+        </article>
+      </div>
+      <p class="spell-message" id="spell-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="site-footer">
+      <span>✦</span> Feito para quem acredita na magia
+    </footer>
+  </main>
+</body>
+</html>
